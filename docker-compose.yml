@@ -1,0 +1,27 @@
+# Backend API in Docker.  Start:  docker compose up -d --build     Logs:  docker compose logs -f
+# Settings come from .env in this folder (never copied into the image).
+#
+# APP_PORT (in .env, default 8000): the port the backend uses on this VM. It listens on 127.0.0.1 only;
+# nginx (deploy/nginx-ved-ai.conf) is the public entry on 80/443 and must proxy to the same port.
+#
+# MongoDB on this same VM: set MONGO_HOST=host.docker.internal:27017 in .env
+# (the extra_hosts line below makes that name point at the VM itself).
+services:
+  backend:
+    build: .
+    image: ved-ai-backend
+    container_name: ved-ai-backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      PORT: "${APP_PORT:-8002}"
+    ports:
+      - "127.0.0.1:${APP_PORT:-8002}:${APP_PORT:-8002}"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os, urllib.request; urllib.request.urlopen('http://127.0.0.1:%s/api/health' % os.environ.get('PORT', '8002'), timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s

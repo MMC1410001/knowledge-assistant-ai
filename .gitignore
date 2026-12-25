@@ -1,0 +1,8 @@
+.env
+node_modules/
+__pycache__/
+data/chats/
+data/answer_cache.json
+backend/venv/
+venv/
+.venv/

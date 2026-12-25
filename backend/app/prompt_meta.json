@@ -1,0 +1,2218 @@
+[
+ {
+  "id": "fbs",
+  "tab": "Assess",
+  "tag": "Risk profile",
+  "art": "dial",
+  "sub": "",
+  "title": "FBS score explained",
+  "desc": "Explain the score and the phase in plain words. No scoring logic.",
+  "q": "Explain {first}'s Financial Behaviour Score",
+  "kw": [
+   "!fbs",
+   "!behaviour score",
+   "!behavior score",
+   "!financial behaviour",
+   "score",
+   "!interpret",
+   "!fbs mean",
+   "!what does fbs",
+   "!coping",
+   "!vulnerable",
+   "!financially fit",
+   "!improve the fbs",
+   "!improve fbs"
+  ],
+  "follow": [
+   "moneysign",
+   "sayit",
+   "holistic"
+  ],
+  "cust": true
+ },
+ {
+  "id": "moneysign",
+  "tab": "Assess",
+  "tag": "Risk profile",
+  "art": "orbit",
+  "sub": "",
+  "title": "Money Sign explained",
+  "desc": "What the Money Sign means: the behavioural biases linked to it.",
+  "q": "What does {first}'s Money Sign say about them?",
+  "kw": [
+   "!money sign",
+   "!moneysign",
+   "!persistent horse",
+   "sign",
+   "!bias",
+   "!whale",
+   "!horse",
+   "!what does the money sign",
+   "!money sign mean"
+  ],
+  "follow": [
+   "fbs",
+   "sayit",
+   "top3"
+  ],
+  "cust": true
+ },
+ {
+  "id": "fbs_value",
+  "tab": "Assess",
+  "tag": "Risk profile",
+  "art": "bars",
+  "sub": "",
+  "title": "Value after advisory",
+  "desc": "How much {first}'s FBS has changed since advisory began, and which parameters moved it.",
+  "q": "How much has {first}'s FBS changed since advisory, and why?",
+  "kw": [
+   "!value after advisory",
+   "!value of advisory",
+   "!value of advice",
+   "!fbs changed",
+   "!fbs change",
+   "!fbs improved",
+   "!fbs fell",
+   "!fbs fall",
+   "!fbs drop",
+   "!fbs rise",
+   "!why did the fbs",
+   "!since advisory"
+  ],
+  "follow": [
+   "fbs",
+   "top3",
+   "brief"
+  ],
+  "cust": true
+ },
+ {
+  "id": "fwp_changes",
+  "tab": "Assess",
+  "tag": "Plan review",
+  "art": "trend",
+  "sub": "",
+  "title": "What changed since the last plan",
+  "desc": "Compare {first}'s last two financial wellness plans, or any two plan dates: the figures, the 14 FBS parameters, the advice and the agreed actions.",
+  "q": "What changed between {first}'s last two financial wellness plans?",
+  "kw": [
+   "!since the last plan",
+   "!between plans",
+   "!between the plans",
+   "!last two plans",
+   "!changed between",
+   "!difference between",
+   "!compare plans",
+   "!compare the plans",
+   "!plan review",
+   "!fwp",
+   "!wellness plan",
+   "re:\\bchange[sd]?\\b.*\\bbetween\\b",
+   "re:\\bdifference\\b.*\\b(?:20\\d\\d|plans?|dates?)\\b"
+  ],
+  "follow": [
+   "fwp_dates",
+   "fbs_value",
+   "actions"
+  ],
+  "cust": true
+ },
+ {
+  "id": "fwp_dates",
+  "tab": "Assess",
+  "tag": "Plan review",
+  "art": "steps",
+  "sub": "",
+  "title": "Plan and consultation dates",
+  "desc": "When {first}'s financial wellness plans were made and when actions were agreed, with the FBS on each date. Pick two dates to compare.",
+  "q": "On which dates did {first}'s consultations happen?",
+  "kw": [
+   "!consultation dates",
+   "!which dates",
+   "!what dates",
+   "!when were",
+   "!plan dates",
+   "!meeting dates",
+   "!past consultations",
+   "!consultations happen",
+   "!when did the consultation"
+  ],
+  "follow": [
+   "fwp_changes",
+   "fbs_value",
+   "brief"
+  ],
+  "cust": true
+ },
+ {
+  "id": "dataq",
+  "tab": "Assess",
+  "tag": "Data check",
+  "art": "stack",
+  "sub": "",
+  "title": "Data to check before advising",
+  "desc": "Check the record before you advise",
+  "q": "What data looks wrong or missing for {first}?",
+  "kw": [
+   "!wrong",
+   "!missing",
+   "!mismatch",
+   "!duplicate",
+   "!incomplete",
+   "!data quality",
+   "looks off",
+   "error",
+   "data",
+   "check",
+   "verify"
+  ],
+  "follow": [
+   "cashflow",
+   "prepay",
+   "life"
+  ],
+  "cust": true
+ },
+ {
+  "id": "sayit",
+  "tab": "Assess",
+  "tag": "Plain words",
+  "art": "bars",
+  "sub": "",
+  "title": "Explain the FBS simply",
+  "desc": "Draft how to explain the FBS to the customer in plain words.",
+  "q": "Draft a plain-language explanation of the FBS for {first}",
+  "kw": [
+   "!plain",
+   "!simply",
+   "!jargon",
+   "!explain to amol",
+   "!explain to the customer"
+  ],
+  "follow": [
+   "fbs",
+   "followup",
+   "holistic"
+  ],
+  "cust": true
+ },
+ {
+  "id": "emergency",
+  "tab": "Advise",
+  "tag": "Emergency Planning",
+  "art": "ring",
+  "sub": "Emergency Planning",
+  "title": "Emergency fund cover",
+  "desc": "Liquid savings against monthly living costs",
+  "q": "How many months of expenses can {first}'s emergency fund cover?",
+  "kw": [
+   "!emergency",
+   "!liquid",
+   "!contingency",
+   "!job loss",
+   "!lose job",
+   "buffer",
+   "months",
+   "last",
+   "rainy"
+  ],
+  "follow": [
+   "emfund_plan",
+   "cashflow",
+   "prepay"
+  ],
+  "cust": true
+ },
+ {
+  "id": "life",
+  "tab": "Advise",
+  "tag": "Emergency Planning",
+  "art": "shield",
+  "sub": "Emergency Planning",
+  "title": "Is life cover enough?",
+  "desc": "Cover, need and gap",
+  "q": "Is {first}'s life cover enough?",
+  "kw": [
+   "!life",
+   "!term",
+   "!sum assured",
+   "!death",
+   "cover",
+   "protection",
+   "insured",
+   "enough"
+  ],
+  "follow": [
+   "life_whatif",
+   "health",
+   "top3"
+  ],
+  "cust": true
+ },
+ {
+  "id": "health",
+  "tab": "Advise",
+  "tag": "Emergency Planning",
+  "art": "cross",
+  "sub": "Emergency Planning",
+  "title": "Is health cover enough?",
+  "desc": "Cover against the ideal for the family",
+  "q": "Is {first}'s health cover enough for the family?",
+  "kw": [
+   "!health",
+   "!mediclaim",
+   "!hospital",
+   "!floater",
+   "medical",
+   "parents",
+   "family cover"
+  ],
+  "follow": [
+   "life",
+   "emergency",
+   "taxregime"
+  ],
+  "cust": true
+ },
+ {
+  "id": "emfund_plan",
+  "tab": "Advise",
+  "tag": "Emergency Planning",
+  "art": "steps",
+  "sub": "Emergency Planning",
+  "title": "Build the emergency fund",
+  "desc": "How quickly the monthly surplus can close the gap",
+  "q": "How can {first} build up the emergency fund?",
+  "kw": [
+   "!build",
+   "!emergency fund",
+   "!create",
+   "how can",
+   "plan",
+   "fund"
+  ],
+  "follow": [
+   "cashflow",
+   "prepay",
+   "top3"
+  ],
+  "cust": true
+ },
+ {
+  "id": "life_whatif",
+  "tab": "Advise",
+  "tag": "Emergency Planning",
+  "art": "shield",
+  "sub": "Emergency Planning",
+  "title": "Add ₹5 Cr of term cover",
+  "desc": "Cover before and after, against the ideal",
+  "q": "What if {first} adds ₹5 Cr of term cover?",
+  "kw": [
+   "!5 cr",
+   "!₹5 cr",
+   "!5cr",
+   "what if",
+   "!extra cover",
+   "!more cover",
+   "!add cover",
+   "!term",
+   "life"
+  ],
+  "follow": [
+   "health",
+   "emergency",
+   "followup"
+  ],
+  "cust": true
+ },
+ {
+  "id": "life_policy",
+  "tab": "Advise",
+  "tag": "Insurance",
+  "art": "shield",
+  "sub": "Emergency Planning",
+  "title": "Life policy advice explained",
+  "desc": "Why the workbook says surrender the traditional policy and add term cover.",
+  "q": "Explain the life insurance advice for {first}",
+  "kw": [
+   "!surrender",
+   "!traditional",
+   "!endowment",
+   "!policy advice",
+   "!replace the policy",
+   "!term instead"
+  ],
+  "follow": [
+   "life",
+   "life_whatif",
+   "commission"
+  ],
+  "cust": true
+ },
+ {
+  "id": "cashflow",
+  "tab": "Advise",
+  "tag": "Expense and Liability",
+  "art": "fall",
+  "sub": "Expense and Liability",
+  "title": "Where the money goes",
+  "desc": "Yearly cash flow from income to what is left",
+  "q": "Where does {first}'s money go each year?",
+  "kw": [
+   "!cash flow",
+   "!cashflow",
+   "!cash-flow",
+   "!surplus",
+   "!deficit",
+   "spend",
+   "expense",
+   "income",
+   "money go",
+   "save"
+  ],
+  "follow": [
+   "emergency",
+   "dataq",
+   "edu"
+  ],
+  "cust": true
+ },
+ {
+  "id": "cashflow_month",
+  "tab": "Advise",
+  "tag": "Expense and Liability",
+  "art": "fall",
+  "sub": "Expense and Liability",
+  "title": "Monthly cash flow",
+  "desc": "A typical month: income in; tax, spending, EMIs, investments and premiums out; and what is left.",
+  "q": "What does {first}'s monthly cash flow look like?",
+  "kw": [
+   "!monthly cash",
+   "!monthly cashflow",
+   "!monthly cash-flow",
+   "!monthly budget",
+   "!month by month",
+   "!per month",
+   "!each month",
+   "!every month",
+   "!monthly income",
+   "!monthly spend",
+   "!monthly surplus",
+   "!monthly deficit",
+   "!in a month",
+   "!a month",
+   "!cash flow",
+   "!cashflow"
+  ],
+  "follow": [
+   "cashflow",
+   "emfund_plan",
+   "sc_sip"
+  ],
+  "cust": true
+ },
+ {
+  "id": "good_debt",
+  "tab": "Advise",
+  "tag": "Loans",
+  "art": "split",
+  "sub": "Expense and Liability",
+  "title": "Borrowing capacity",
+  "desc": "The loan and EMI range the workbook suggests as good debt.",
+  "q": "How much good debt can {first} take on?",
+  "kw": [
+   "!good debt",
+   "!bad debt",
+   "!how much debt",
+   "!how much loan",
+   "!borrow",
+   "!loan range",
+   "!take a loan",
+   "!new loan",
+   "!loan capacity"
+  ],
+  "follow": [
+   "cashflow",
+   "emergency",
+   "card_fit"
+  ],
+  "cust": true
+ },
+ {
+  "id": "card_fit",
+  "tab": "Advise",
+  "tag": "Credit card",
+  "art": "stack",
+  "sub": "Expense and Liability",
+  "title": "Credit card fit",
+  "desc": "The cards on file against what the customer spends",
+  "q": "Are {first}'s credit cards a good fit?",
+  "kw": [
+   "!credit card",
+   "!card fit",
+   "!rewards",
+   "!lounge",
+   "!cashback",
+   "!annual fee",
+   "!card good",
+   "!my card",
+   "!his card",
+   "!her card"
+  ],
+  "follow": [
+   "cashflow",
+   "good_debt",
+   "top3"
+  ],
+  "cust": true
+ },
+ {
+  "id": "prepay",
+  "tab": "Advise",
+  "tag": "Expense and Liability",
+  "art": "orbit",
+  "sub": "Expense and Liability",
+  "title": "Prepay the home loan?",
+  "desc": "Interest saved against investing the same money",
+  "q": "Should {first} prepay the home loan?",
+  "kw": [
+   "!prepay",
+   "!home loan",
+   "!foreclos",
+   "!emi",
+   "loan",
+   "interest",
+   "liabilit"
+  ],
+  "follow": [
+   "prepay_whatif",
+   "emergency",
+   "taxregime"
+  ],
+  "cust": true
+ },
+ {
+  "id": "prepay_whatif",
+  "tab": "Advise",
+  "tag": "Expense and Liability",
+  "art": "steps",
+  "sub": "Expense and Liability",
+  "title": "Prepay ₹20 L instead",
+  "desc": "The same comparison for a larger prepayment",
+  "q": "What if {first} prepays ₹20 L of the loan?",
+  "kw": [
+   "!20 l",
+   "!₹20",
+   "!20 lakh",
+   "!20l",
+   "what if",
+   "prepay",
+   "instead"
+  ],
+  "follow": [
+   "emergency",
+   "retire",
+   "cashflow"
+  ],
+  "cust": true
+ },
+ {
+  "id": "networth",
+  "tab": "Advise",
+  "tag": "Asset Allocation",
+  "art": "pie",
+  "sub": "Asset Allocation",
+  "title": "Net worth and split",
+  "desc": "Assets, loan and where the money sits",
+  "q": "What is {first}'s net worth and how is it split?",
+  "kw": [
+   "!net worth",
+   "!networth",
+   "!assets",
+   "!wealth",
+   "!worth",
+   "liabilit",
+   "split",
+   "how much does he have",
+   "balance sheet"
+  ],
+  "follow": [
+   "concentration",
+   "cashflow",
+   "retire"
+  ],
+  "cust": true
+ },
+ {
+  "id": "concentration",
+  "tab": "Advise",
+  "tag": "Asset Allocation",
+  "art": "bars",
+  "sub": "Asset Allocation",
+  "title": "Portfolio concentration",
+  "desc": "Where the investments are bunched",
+  "q": "Is {first}'s portfolio concentrated anywhere?",
+  "kw": [
+   "!concentrat",
+   "!allocation",
+   "!diversif",
+   "!gold",
+   "!overweight",
+   "portfolio",
+   "equity",
+   "mix",
+   "spread"
+  ],
+  "follow": [
+   "emergency",
+   "retire",
+   "networth"
+  ],
+  "cust": true
+ },
+ {
+  "id": "mf_check",
+  "tab": "Advise",
+  "tag": "Mutual funds",
+  "art": "pie",
+  "sub": "Asset Allocation",
+  "title": "Mutual fund check",
+  "desc": "Expense-ratio cost over time and fund overlap.",
+  "q": "Check {first}'s mutual funds for cost and overlap",
+  "kw": [
+   "!expense ratio",
+   "!overlap",
+   "!mutual fund",
+   "!mf check",
+   "!fund cost",
+   "!direct plan",
+   "!fund quality"
+  ],
+  "follow": [
+   "concentration",
+   "commission",
+   "networth"
+  ],
+  "cust": true
+ },
+ {
+  "id": "commission",
+  "tab": "Advise",
+  "tag": "Commission loss",
+  "art": "fall",
+  "sub": "Asset Allocation",
+  "title": "Commission loss explained",
+  "desc": "What the workbook shows as lost to commission, till date and projected.",
+  "q": "How much has {first} lost to commission?",
+  "kw": [
+   "!commission",
+   "!hidden cost",
+   "!hidden charges"
+  ],
+  "follow": [
+   "life_policy",
+   "mf_check",
+   "life"
+  ],
+  "cust": true
+ },
+ {
+  "id": "taxregime",
+  "tab": "Advise",
+  "tag": "Tax planning",
+  "art": "split",
+  "sub": "Tax planning",
+  "title": "Old or new tax regime?",
+  "desc": "Tax under each regime for FY 2026-27",
+  "q": "Should {first} stay on the current tax regime or switch?",
+  "kw": [
+   "!regime",
+   "!itr",
+   "!slab",
+   "!switch",
+   "tax",
+   "old",
+   "new"
+  ],
+  "follow": [
+   "deductions",
+   "nps_whatif",
+   "prepay"
+  ],
+  "cust": true
+ },
+ {
+  "id": "deductions",
+  "tab": "Advise",
+  "tag": "Tax planning",
+  "art": "stack",
+  "sub": "Tax planning",
+  "title": "Missed tax deductions",
+  "desc": "Claimed, room left, and the tax it could save",
+  "q": "Which tax deductions is {first} not using fully?",
+  "kw": [
+   "!deduction",
+   "!80c",
+   "!80d",
+   "!80ccd",
+   "!24(b)",
+   "!missed",
+   "nps",
+   "exemption",
+   "save tax"
+  ],
+  "follow": [
+   "nps_whatif",
+   "taxregime",
+   "retire"
+  ],
+  "cust": true
+ },
+ {
+  "id": "nps_whatif",
+  "tab": "Advise",
+  "tag": "Tax planning",
+  "art": "steps",
+  "sub": "Tax planning",
+  "title": "Add ₹50,000 to NPS",
+  "desc": "Tax saved in each regime",
+  "q": "What if {first} puts ₹50,000 more into NPS?",
+  "kw": [
+   "!nps",
+   "!50,000",
+   "!50000",
+   "!50k",
+   "!80ccd",
+   "what if"
+  ],
+  "follow": [
+   "taxregime",
+   "retire",
+   "followup"
+  ],
+  "cust": true
+ },
+ {
+  "id": "retire",
+  "tab": "Advise",
+  "tag": "Retirement planning",
+  "art": "dial",
+  "sub": "Retirement and goals",
+  "title": "On track for retirement?",
+  "desc": "Chance the savings last, and what closes any gap",
+  "q": "Is {first} on track to retire as planned?",
+  "kw": [
+   "!retire",
+   "!retirement",
+   "!corpus",
+   "!pension",
+   "!fire",
+   "old age",
+   "!on track"
+  ],
+  "follow": [
+   "edu",
+   "concentration",
+   "nps_whatif"
+  ],
+  "cust": true
+ },
+ {
+  "id": "edu",
+  "tab": "Advise",
+  "tag": "Goals",
+  "art": "ring",
+  "sub": "Retirement and goals",
+  "title": "Fund the children's education?",
+  "desc": "Each education goal, its future cost and the SIP needed",
+  "q": "Can {first} fund the children's education?",
+  "kw": [
+   "!educat",
+   "!child",
+   "!daughter",
+   "!sukanya",
+   "!ssy",
+   "son",
+   "school",
+   "college",
+   "kids",
+   "girl",
+   "boy"
+  ],
+  "follow": [
+   "cashflow",
+   "retire",
+   "followup"
+  ],
+  "cust": true
+ },
+ {
+  "id": "estate",
+  "tab": "Advise",
+  "tag": "Will and estate",
+  "art": "nodes",
+  "sub": "Will and estate",
+  "title": "Will and estate planning",
+  "desc": "Check what is missing. EOS has no card for this today.",
+  "q": "What does {first} need for will and estate planning?",
+  "kw": [
+   "!will",
+   "!estate",
+   "!nominee",
+   "!succession",
+   "!guardian"
+  ],
+  "follow": [
+   "holistic",
+   "dataq",
+   "followup"
+  ],
+  "cust": true
+ },
+ {
+  "id": "holistic",
+  "tab": "Advise",
+  "tag": "Holistic plan",
+  "art": "nodes",
+  "sub": "Holistic",
+  "title": "Holistic plan: what to do first",
+  "desc": "Order the actions across all areas and explain why.",
+  "q": "What should {first} act on first, across all areas?",
+  "kw": [
+   "!holistic",
+   "!order of actions",
+   "!all areas",
+   "!sequence",
+   "!what first",
+   "first",
+   "plan",
+   "priority"
+  ],
+  "follow": [
+   "emfund_plan",
+   "prepay",
+   "cview"
+  ],
+  "cust": true
+ },
+ {
+  "id": "cview",
+  "tab": "Advise",
+  "tag": "Customer view",
+  "art": "split",
+  "sub": "Holistic",
+  "title": "Customer view: FBS today",
+  "desc": "A simple page for the customer. Rule engine scores. The assistant writes the words.",
+  "q": "Make the customer view for {first}",
+  "kw": [
+   "!customer view",
+   "!before and after",
+   "!progress page",
+   "!show the customer",
+   "customer page"
+  ],
+  "follow": [
+   "sayit",
+   "holistic",
+   "followup"
+  ],
+  "cust": true
+ },
+ {
+  "id": "toolkit",
+  "tab": "Advise",
+  "tag": "Advisory toolkit",
+  "art": "stack",
+  "sub": "Holistic",
+  "title": "Run an advisory toolkit",
+  "desc": "Run a toolkit for the customer and explain the result.",
+  "q": "Run an advisory toolkit for {name}",
+  "kw": [
+   "!toolkit",
+   "!run the toolkit"
+  ],
+  "follow": [
+   "holistic",
+   "cview",
+   "followup"
+  ],
+  "cust": true
+ },
+ {
+  "id": "followup",
+  "tab": "Act",
+  "tag": "Message",
+  "art": "steps",
+  "sub": "",
+  "title": "Draft a follow-up message",
+  "desc": "A short message to send after the call",
+  "q": "Draft a follow-up message to {first}",
+  "kw": [
+   "!follow-up",
+   "!follow up",
+   "!draft",
+   "!email",
+   "!whatsapp",
+   "message",
+   "write to",
+   "send"
+  ],
+  "follow": [
+   "calllog",
+   "top3",
+   "dataq"
+  ],
+  "cust": true
+ },
+ {
+  "id": "calllog",
+  "tab": "Act",
+  "tag": "Call note",
+  "art": "stack",
+  "sub": "",
+  "title": "Write the call note",
+  "desc": "A note from what we discussed in this chat",
+  "q": "Write the call note from this chat",
+  "kw": [
+   "!call note",
+   "!minutes",
+   "!mom",
+   "!log",
+   "note",
+   "record",
+   "summary of this chat"
+  ],
+  "follow": [
+   "followup",
+   "top3",
+   "dataq"
+  ],
+  "cust": true
+ },
+ {
+  "id": "actions",
+  "tab": "Act",
+  "tag": "Open actions",
+  "art": "bars",
+  "sub": "",
+  "title": "Open actions",
+  "desc": "List what the customer must do, from the cards and this chat.",
+  "q": "What are {first}'s open actions?",
+  "kw": [
+   "!open actions",
+   "!action items",
+   "!to do",
+   "!todo",
+   "!pending",
+   "actions"
+  ],
+  "follow": [
+   "followup",
+   "calllog",
+   "top3"
+  ],
+  "cust": true
+ },
+ {
+  "id": "brief",
+  "tab": "Next meeting",
+  "tag": "Meeting prep",
+  "art": "ring",
+  "sub": "",
+  "title": "Brief me before the call",
+  "desc": "A one-page snapshot and what stands out",
+  "q": "Give me a quick brief on {first} before the call",
+  "kw": [
+   "!brief",
+   "!summar",
+   "!overview",
+   "!snapshot",
+   "before the call",
+   "who is",
+   "about amol",
+   "profile"
+  ],
+  "follow": [
+   "top3",
+   "dataq",
+   "networth"
+  ],
+  "cust": true
+ },
+ {
+  "id": "top3",
+  "tab": "Next meeting",
+  "tag": "Agenda",
+  "art": "steps",
+  "sub": "",
+  "title": "What to raise first",
+  "desc": "The 3 topics to open with and why",
+  "q": "What are the top three things to raise with {first}?",
+  "kw": [
+   "!top 3",
+   "!top three",
+   "!raise",
+   "!first",
+   "!priorit",
+   "discuss",
+   "agenda",
+   "focus",
+   "talk about",
+   "important"
+  ],
+  "follow": [
+   "taxregime",
+   "emergency",
+   "life"
+  ],
+  "cust": true
+ },
+ {
+  "id": "changed",
+  "tab": "Next meeting",
+  "tag": "Since last meeting",
+  "art": "fall",
+  "sub": "",
+  "title": "What changed since the last meeting",
+  "desc": "Compare now with the last meeting before you start.",
+  "q": "What has changed for {first} since the last meeting?",
+  "kw": [
+   "!changed",
+   "!since the last",
+   "!last meeting",
+   "!what is new",
+   "update",
+   "difference"
+  ],
+  "follow": [
+   "brief",
+   "top3",
+   "actions"
+  ],
+  "cust": true
+ },
+ {
+  "id": "renewal",
+  "tab": "Next meeting",
+  "tag": "Renewal",
+  "art": "dial",
+  "sub": "",
+  "title": "Prepare the renewal talk",
+  "desc": "Plan dates, value delivered and FBS movement",
+  "q": "Prepare the renewal talk for {first}",
+  "kw": [
+   "!renewal",
+   "!renew"
+  ],
+  "follow": [
+   "cview",
+   "changed",
+   "actions"
+  ],
+  "cust": true
+ },
+ {
+  "id": "platform",
+  "tab": "RIA support",
+  "tag": "Using EOS",
+  "art": "nodes",
+  "sub": "",
+  "title": "How to use EOS",
+  "desc": "Ask how to do a task. Answers come from approved help content.",
+  "q": "How do I log a call in EOS?",
+  "kw": [
+   "!how do i",
+   "!how to",
+   "!where do i",
+   "!log a call",
+   "!in eos",
+   "steps"
+  ],
+  "follow": [
+   "findclients",
+   "learn_aaa",
+   "learn_holistic"
+  ],
+  "cust": false
+ },
+ {
+  "id": "yields",
+  "tab": "RIA support",
+  "tag": "Yield",
+  "art": "bars",
+  "sub": "",
+  "title": "Value under advice and yield",
+  "desc": "VUA, investable assets and the workbook's growth rates",
+  "q": "What is {first}'s value under advice and expected yield?",
+  "kw": [
+   "!yield",
+   "!vua",
+   "!earn from",
+   "portfolio yield"
+  ],
+  "follow": [
+   "payments",
+   "networth",
+   "concentration"
+  ],
+  "cust": true
+ },
+ {
+  "id": "payments",
+  "tab": "RIA support",
+  "tag": "Payments",
+  "art": "stack",
+  "sub": "",
+  "title": "Payments received from clients",
+  "desc": "See what each client paid and what is due.",
+  "q": "Which clients have paid this month?",
+  "kw": [
+   "!payment",
+   "!paid me",
+   "!fees received",
+   "!invoice",
+   "earned"
+  ],
+  "follow": [
+   "yields",
+   "findclients",
+   "platform"
+  ],
+  "cust": false
+ },
+ {
+  "id": "findclients",
+  "tab": "RIA support",
+  "tag": "Find clients",
+  "art": "orbit",
+  "sub": "",
+  "title": "Find clients with filters",
+  "desc": "Ask in plain words. The assistant turns it into filters and explains the list.",
+  "q": "Which clients have less than 3 months of emergency cover?",
+  "kw": [
+   "!which clients",
+   "!find clients",
+   "!clients who",
+   "!clients with",
+   "!list of clients",
+   "filter"
+  ],
+  "follow": [
+   "yields",
+   "payments",
+   "platform"
+  ],
+  "cust": false
+ },
+ {
+  "id": "learn_holistic",
+  "tab": "Learn",
+  "tag": "Holistic planning",
+  "art": "nodes",
+  "sub": "",
+  "title": "What is holistic planning?",
+  "desc": "Explain it to a new RIA with an example.",
+  "q": "Explain holistic planning to me",
+  "kw": [
+   "!holistic planning",
+   "!what is holistic",
+   "!explain holistic"
+  ],
+  "follow": [
+   "holistic",
+   "learn_aaa"
+  ],
+  "cust": false
+ },
+ {
+  "id": "learn_aaa",
+  "tab": "Learn",
+  "tag": "Advice cycle",
+  "art": "steps",
+  "sub": "",
+  "title": "The AAA cycle",
+  "desc": "Assess, Advise, Act, and where the assistant helps at each step.",
+  "q": "Explain the Assess, Advise, Act cycle",
+  "kw": [
+   "!aaa",
+   "!assess advise act",
+   "!advice cycle",
+   "!cycle"
+  ],
+  "follow": [
+   "learn_holistic",
+   "platform"
+  ],
+  "cust": false
+ },
+ {
+  "id": "macro_calendar",
+  "tab": "Advise",
+  "tag": "India macro",
+  "art": "steps",
+  "sub": "Macro research",
+  "title": "India macro calendar",
+  "desc": "Releases this month with impact ratings, and the figures and insight for any indicator already out.",
+  "q": "What is on the India macro calendar this month?",
+  "kw": [
+   "!macro",
+   "!economic calendar",
+   "!macro calendar",
+   "!hsbc",
+   "!pmi",
+   "!repo rate",
+   "!rbi",
+   "!mpc",
+   "!monetary policy",
+   "!forex reserves",
+   "!fx reserves",
+   "!foreign exchange reserves",
+   "!cpi",
+   "!wpi",
+   "!iip",
+   "!gst collections",
+   "!unemployment rate",
+   "!money supply",
+   "!trade balance",
+   "!capex",
+   "!capital expenditure",
+   "!core industries",
+   "inflation",
+   "release",
+   "!this week's releases",
+   "!what's next on the calendar",
+   "!high impact events",
+   "!high impact releases",
+   "!medium impact events",
+   "!low impact events",
+   "!bank credit growth",
+   "!macro events",
+   "!upcoming releases",
+   "!release calendar",
+   "!calendar events",
+   "!india macro"
+  ],
+  "follow": [
+   "market_pe"
+  ],
+  "cust": false
+ },
+ {
+  "id": "market_pe",
+  "tab": "Advise",
+  "tag": "Global markets",
+  "art": "bars",
+  "sub": "Macro research",
+  "title": "Market P/E and valuation",
+  "desc": "Global market valuation for 20 countries. Ask about one country, a comparison, or a ranking.",
+  "q": "How does India's market valuation compare with other countries?",
+  "kw": [
+   "!p/e",
+   "!pe ratio",
+   "!price to earnings",
+   "!price-to-earnings",
+   "!cape",
+   "!shiller",
+   "!valuation score",
+   "!market valuation",
+   "!global market",
+   "!overvalued",
+   "!undervalued",
+   "!fairly valued",
+   "!nifty",
+   "!nikkei",
+   "!kospi",
+   "!s&p 500",
+   "!hang seng",
+   "!bovespa",
+   "!market p/e",
+   "valuation",
+   "expensive",
+   "cheap",
+   "country",
+   "countries",
+   "!ytd return",
+   "!1-year return",
+   "!one-year return",
+   "!market returns"
+  ],
+  "follow": [
+   "macro_calendar"
+  ],
+  "cust": false
+ },
+ {
+  "id": "sc_car",
+  "tab": "What-If",
+  "tag": "Lifestyle",
+  "art": "dial",
+  "sub": "Lifestyle",
+  "title": "Dream car vs retirement",
+  "desc": "Can {first} buy the car and still retire on time? Cash or loan, and the most it can cost.",
+  "q": "What if {first} buys a car?",
+  "kw": [
+   "re:\\bcars?\\b",
+   "!vehicle",
+   "!suv",
+   "!dream car",
+   "!car loan",
+   "re:\\bbikes?\\b"
+  ],
+  "follow": [
+   "sc_maxlife",
+   "sc_lux",
+   "sc_retire"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_home",
+  "tab": "What-If",
+  "tag": "Lifestyle",
+  "art": "nodes",
+  "sub": "Lifestyle",
+  "title": "Upgrade the house or financial freedom?",
+  "desc": "Bigger down payment, EMI, stamp duty and upkeep against every goal.",
+  "q": "What if {first} upgrades the house on a loan?",
+  "kw": [
+   "!bigger home",
+   "!home upgrade",
+   "!upgrade the house",
+   "!buy a home",
+   "!buy a house",
+   "!buys a house",
+   "!buys a home",
+   "!new house",
+   "!new home",
+   "!flat",
+   "!apartment",
+   "re:\\bhouse\\b",
+   "!second property"
+  ],
+  "follow": [
+   "sc_second",
+   "sc_prepay",
+   "sc_rate"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_wedding",
+  "tab": "What-If",
+  "tag": "Lifestyle",
+  "art": "ring",
+  "sub": "Lifestyle",
+  "title": "The big wedding vs family security",
+  "desc": "What if the wedding costs more than planned, and which goals must change?",
+  "q": "What if {first}'s family wedding costs more than planned?",
+  "kw": [
+   "!wedding",
+   "!marriage",
+   "re:\\bmarry\\b"
+  ],
+  "follow": [
+   "sc_parents",
+   "sc_sip",
+   "sc_maxlife"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_maxlife",
+  "tab": "What-If",
+  "tag": "Lifestyle",
+  "art": "dial",
+  "sub": "Lifestyle",
+  "title": "What is the most I can afford?",
+  "desc": "The highest price that keeps retirement on track, not just 'can I afford this'.",
+  "q": "What is the most {first} can spend on a purchase and stay on track?",
+  "kw": [
+   "!most i can afford",
+   "!most he can afford",
+   "!most she can afford",
+   "!how much can",
+   "!maximum budget",
+   "!max budget"
+  ],
+  "follow": [
+   "sc_car",
+   "sc_home",
+   "sc_lux"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_parents",
+  "tab": "What-If",
+  "tag": "Family",
+  "art": "orbit",
+  "sub": "Family",
+  "title": "Supporting parents",
+  "desc": "A monthly contribution to parents' care, after inflation.",
+  "q": "What if {first} supports their parents every month?",
+  "kw": [
+   "!parents",
+   "!parent's",
+   "!support his parents",
+   "!support her parents",
+   "!elderly",
+   "!mother",
+   "!father",
+   "!in-laws"
+  ],
+  "follow": [
+   "sc_medical",
+   "sc_sip",
+   "sc_spouse"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_edu",
+  "tab": "What-If",
+  "tag": "Family",
+  "art": "ring",
+  "sub": "Family",
+  "title": "Child's education abroad",
+  "desc": "Fees growing in a foreign currency while the rupee weakens.",
+  "q": "What if {first}'s child studies abroad?",
+  "kw": [
+   "!abroad",
+   "!overseas",
+   "!study abroad",
+   "!studies abroad",
+   "!foreign university",
+   "!masters",
+   "!mba",
+   "!education abroad",
+   "child",
+   "children"
+  ],
+  "follow": [
+   "sc_childlater",
+   "sc_sip",
+   "sc_parents"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_childlater",
+  "tab": "What-If",
+  "tag": "Family",
+  "art": "orbit",
+  "sub": "Family",
+  "title": "A child later than planned",
+  "desc": "Delivery, childcare and a saving cut well before education fees begin.",
+  "q": "What if {first} has a child in 2 years?",
+  "kw": [
+   "!have a child",
+   "!has a child",
+   "!new baby",
+   "!baby",
+   "!childcare",
+   "!parental leave"
+  ],
+  "follow": [
+   "sc_edu",
+   "sc_spouse",
+   "sc_sip"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_spouse",
+  "tab": "What-If",
+  "tag": "Family",
+  "art": "split",
+  "sub": "Family",
+  "title": "One spouse stops working",
+  "desc": "Can the household keep its goals on one income without using up its reserves?",
+  "q": "What if {first}'s spouse takes a 5-year career break?",
+  "kw": [
+   "!spouse stops",
+   "!spouse quits",
+   "!wife stops",
+   "!husband stops",
+   "!one income",
+   "!single income",
+   "!career break"
+  ],
+  "follow": [
+   "sc_childlater",
+   "sc_jobloss",
+   "sc_sip"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_retire",
+  "tab": "What-If",
+  "tag": "Career",
+  "art": "bars",
+  "sub": "Career",
+  "title": "Retire earlier or later",
+  "desc": "The same plan at different retirement ages.",
+  "q": "What if {first} retires earlier than planned?",
+  "kw": [
+   "!retire earlier",
+   "!retire early",
+   "!retires earlier",
+   "!retires early",
+   "!retire later",
+   "!retires later",
+   "!early retirement",
+   "!retire at",
+   "!retires at",
+   "re:retir\\w*\\s+\\d+\\s+years?"
+  ],
+  "follow": [
+   "sc_fi",
+   "sc_longevity",
+   "sc_crash"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_salary",
+  "tab": "What-If",
+  "tag": "Career",
+  "art": "trend",
+  "sub": "Career",
+  "title": "Salary stops growing",
+  "desc": "A flat salary flattens the saving path; goals feel it years later.",
+  "q": "What if {first}'s salary growth slows to 3% for 10 years?",
+  "kw": [
+   "!salary growth",
+   "!no hike",
+   "!no increment",
+   "!salary stops",
+   "!pay freeze",
+   "!salary freeze"
+  ],
+  "follow": [
+   "sc_switch",
+   "sc_sip",
+   "sc_retire"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_jobloss",
+  "tab": "What-If",
+  "tag": "Career",
+  "art": "fall",
+  "sub": "Career",
+  "title": "Loss of income",
+  "desc": "How long the reserve lasts and what it does to the long-term plan.",
+  "q": "What if {first} loses their job for a year?",
+  "kw": [
+   "!lose his job",
+   "!loses his job",
+   "!lose her job",
+   "!loses her job",
+   "!lost his job",
+   "!lost her job",
+   "!loses the job",
+   "!job loss",
+   "!laid off",
+   "!layoff",
+   "!income stops",
+   "!no income",
+   "!loss of income",
+   "!unemploy",
+   "!sabbatical",
+   "!career break"
+  ],
+  "follow": [
+   "sc_disab",
+   "sc_shocks",
+   "emergency"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_longevity",
+  "tab": "What-If",
+  "tag": "Career",
+  "art": "steps",
+  "sub": "Career",
+  "title": "Retire early but live longer",
+  "desc": "What if retirement lasts to 100 rather than 90?",
+  "q": "What if {first} lives to 100?",
+  "kw": [
+   "!live to 100",
+   "!lives to 100",
+   "!live longer",
+   "!lives longer",
+   "!longevity",
+   "!live till"
+  ],
+  "follow": [
+   "sc_retire",
+   "sc_healthinfl",
+   "sc_inflation"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_switch",
+  "tab": "What-If",
+  "tag": "Career",
+  "art": "split",
+  "sub": "Career",
+  "title": "A lower-paying passion career",
+  "desc": "A gap between jobs and lower pay: switch now, build a fund first, or wait.",
+  "q": "What if {first} moves to a lower-paying career?",
+  "kw": [
+   "!passion career",
+   "!career switch",
+   "!change career",
+   "!lower-paying",
+   "!lower paying",
+   "!switch career"
+  ],
+  "follow": [
+   "sc_salary",
+   "sc_fi",
+   "sc_jobloss"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_fi",
+  "tab": "What-If",
+  "tag": "Career",
+  "art": "orbit",
+  "sub": "Career",
+  "title": "Financial independence over maximum wealth",
+  "desc": "Stop full-time work sooner and earn less part-time: wealth vs time freedom.",
+  "q": "What if {first} stops full-time work 8 years early and works part-time?",
+  "kw": [
+   "!financial independence",
+   "!part-time",
+   "!part time",
+   "!semi-retire",
+   "!semi retire"
+  ],
+  "follow": [
+   "sc_retire",
+   "sc_longevity",
+   "sc_switch"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_sip",
+  "tab": "What-If",
+  "tag": "Investing",
+  "art": "steps",
+  "sub": "Investing",
+  "title": "Raise or cut the monthly SIP",
+  "desc": "What a bigger or smaller SIP does to retirement.",
+  "q": "What if {first} raises the monthly SIP?",
+  "kw": [
+   "re:\\bsips?\\b",
+   "!stop investing",
+   "!pause investing",
+   "!step up",
+   "!step-up",
+   "!invest more",
+   "!save more",
+   "!monthly investment"
+  ],
+  "follow": [
+   "sc_stopinv",
+   "sc_lumpvs",
+   "sc_retire"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_stopinv",
+  "tab": "What-If",
+  "tag": "Investing",
+  "art": "fall",
+  "sub": "Investing",
+  "title": "Stop investing for a while",
+  "desc": "The corpus difference and the extra saving needed afterwards to recover.",
+  "q": "What if {first} pauses investing for 2 years?",
+  "kw": [
+   "!pause investing",
+   "!stop investing",
+   "!pause sip",
+   "!stop sip",
+   "!stop the sip",
+   "!pause the sip",
+   "!sip pause"
+  ],
+  "follow": [
+   "sc_sip",
+   "sc_spouse",
+   "sc_jobloss"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_prop",
+  "tab": "What-If",
+  "tag": "Investing",
+  "art": "pie",
+  "sub": "Investing",
+  "title": "Most of the wealth is in property",
+  "desc": "Crorepati on paper but short of liquid assets: can investable money fund retirement?",
+  "q": "What if {first} wants to retire in 5 years without selling property?",
+  "kw": [
+   "!wealth in property",
+   "!tied up in property",
+   "!real estate heavy",
+   "!property rich",
+   "!asset rich",
+   "!cash poor"
+  ],
+  "follow": [
+   "sc_retire",
+   "sc_second",
+   "sc_lumpvs"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_employer",
+  "tab": "What-If",
+  "tag": "Investing",
+  "art": "fall",
+  "sub": "Investing",
+  "title": "Employer stock crashes",
+  "desc": "A large single holding falls sharply, maybe with income loss too. Do not assume recovery.",
+  "q": "What if {first}'s employer stock falls 50%?",
+  "kw": [
+   "!employer stock",
+   "!company stock",
+   "re:\\besops?\\b.*\\b(fall|crash|drop)",
+   "re:\\brsus?\\b",
+   "!single stock"
+  ],
+  "follow": [
+   "sc_jobloss",
+   "sc_crash",
+   "sc_shocks"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_lumpvs",
+  "tab": "What-If",
+  "tag": "Investing",
+  "art": "steps",
+  "sub": "Investing",
+  "title": "Lump sum or gradual investing?",
+  "desc": "All at once or in stages: how often each wins and how bad the poor outcomes are.",
+  "q": "Should {first} invest a lump sum all at once or in stages?",
+  "kw": [
+   "!lump sum or",
+   "!all at once",
+   "!in stages",
+   "!staged",
+   "!stp",
+   "!lumpsum vs",
+   "!lump sum vs"
+  ],
+  "follow": [
+   "sc_sip",
+   "sc_prepay",
+   "sc_crashearly"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_vacation",
+  "tab": "What-If",
+  "tag": "Travel",
+  "art": "orbit",
+  "sub": "Travel",
+  "title": "The annual luxury vacation",
+  "desc": "A visible cost today and an opportunity cost in the wealth it could have built.",
+  "q": "What if {first} spends ₹3 L more on travel every year?",
+  "kw": [
+   "!vacation",
+   "!holiday",
+   "!holidays",
+   "!travel every year",
+   "!luxury travel",
+   "!foreign trip"
+  ],
+  "follow": [
+   "sc_bigtrip",
+   "sc_sabbatical",
+   "sc_sip"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_sabbatical",
+  "tab": "What-If",
+  "tag": "Travel",
+  "art": "steps",
+  "sub": "Travel",
+  "title": "A year off to travel",
+  "desc": "No income for a while plus the cost of the trip: can the reserve carry it?",
+  "q": "What if {first} takes a year off work to travel?",
+  "kw": [
+   "!sabbatical",
+   "!year off",
+   "!gap year",
+   "!time off to travel",
+   "!break to travel"
+  ],
+  "follow": [
+   "sc_vacation",
+   "sc_jobloss",
+   "emergency"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_bigtrip",
+  "tab": "What-If",
+  "tag": "Travel",
+  "art": "dial",
+  "sub": "Travel",
+  "title": "A once-in-a-lifetime trip",
+  "desc": "One large trip now or later: the effect on retirement and the reserve.",
+  "q": "What if {first} spends ₹15 L on a once-in-a-lifetime trip?",
+  "kw": [
+   "!once-in-a-lifetime",
+   "!once in a lifetime",
+   "!world tour",
+   "!dream trip",
+   "!big trip",
+   "!bucket list"
+  ],
+  "follow": [
+   "sc_vacation",
+   "sc_sabbatical",
+   "sc_maxlife"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_prepay",
+  "tab": "What-If",
+  "tag": "Debt & property",
+  "art": "split",
+  "sub": "Debt & property",
+  "title": "Prepay the loan or invest",
+  "desc": "Certain interest saved against the chance investing does better.",
+  "q": "Should {first} prepay the loan or invest the surplus?",
+  "kw": [
+   "!prepay",
+   "!pre-pay",
+   "!part payment",
+   "!part-payment",
+   "!or invest",
+   "!prepay or invest",
+   "!invest the surplus",
+   "!close the loan early"
+  ],
+  "follow": [
+   "sc_rate",
+   "sc_lumpvs",
+   "emergency"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_rate",
+  "tab": "What-If",
+  "tag": "Debt & property",
+  "art": "trend",
+  "sub": "Debt & property",
+  "title": "Home-loan rate rises",
+  "desc": "A higher EMI or a longer loan: what each costs.",
+  "q": "What if the rate on {first}'s home loan rises 2 points?",
+  "kw": [
+   "!rate rise",
+   "!rate rises",
+   "!rate hike",
+   "!interest rate rises",
+   "!interest rates rise",
+   "!floating rate",
+   "!emi goes up",
+   "!emi rises"
+  ],
+  "follow": [
+   "sc_prepay",
+   "cashflow",
+   "sc_second"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_second",
+  "tab": "What-If",
+  "tag": "Debt & property",
+  "art": "nodes",
+  "sub": "Debt & property",
+  "title": "A second property on a loan",
+  "desc": "Down payment, EMI, stamp duty, upkeep and rent against retirement.",
+  "q": "What if {first} buys a second property on a loan and rents it out?",
+  "kw": [
+   "!second property",
+   "!second home",
+   "!investment property",
+   "!rental property",
+   "!buy to let"
+  ],
+  "follow": [
+   "sc_prop",
+   "sc_rate",
+   "sc_home"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_lux",
+  "tab": "What-If",
+  "tag": "Debt & property",
+  "art": "dial",
+  "sub": "Debt & property",
+  "title": "A loan for a luxury purchase",
+  "desc": "Cash, loan or cheaper: total cost and flexibility, not just the EMI.",
+  "q": "What if {first} takes a loan for a ₹50 L luxury purchase?",
+  "kw": [
+   "!luxury",
+   "!yacht"
+  ],
+  "follow": [
+   "sc_car",
+   "sc_maxlife",
+   "sc_prepay"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_medical",
+  "tab": "What-If",
+  "tag": "Health & safety",
+  "art": "cross",
+  "sub": "Health & safety",
+  "title": "Large medical expense",
+  "desc": "A bill insurance will not cover: the reserve and the plan afterwards.",
+  "q": "What if {first} faces a large medical expense?",
+  "kw": [
+   "!medical expense",
+   "!medical bill",
+   "!hospital bill",
+   "!hospitalis",
+   "!hospitaliz",
+   "!surgery",
+   "!treatment",
+   "!critical illness",
+   "!hospital",
+   "medical"
+  ],
+  "follow": [
+   "health",
+   "sc_disab",
+   "sc_healthinfl"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_disab",
+  "tab": "What-If",
+  "tag": "Health & safety",
+  "art": "cross",
+  "sub": "Health & safety",
+  "title": "Cannot work for a long period",
+  "desc": "Income stops for 24 months with limited benefits: reserve, portfolio and goals.",
+  "q": "What if {first} cannot work for 2 years?",
+  "kw": [
+   "!cannot work",
+   "!can't work",
+   "!disability",
+   "!disabled",
+   "!long illness",
+   "!critical illness"
+  ],
+  "follow": [
+   "sc_medical",
+   "sc_accident",
+   "health"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_healthinfl",
+  "tab": "What-If",
+  "tag": "Health & safety",
+  "art": "trend",
+  "sub": "Health & safety",
+  "title": "Healthcare inflation much higher",
+  "desc": "Medical costs rising much faster than prices: a stress test for retirement.",
+  "q": "What if {first}'s healthcare costs rise much faster than inflation?",
+  "kw": [
+   "!healthcare inflation",
+   "!medical inflation",
+   "!health costs rise",
+   "!medical costs rise"
+  ],
+  "follow": [
+   "sc_medical",
+   "sc_inflation",
+   "health"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_protect",
+  "tab": "What-If",
+  "tag": "Health & safety",
+  "art": "shield",
+  "sub": "Health & safety",
+  "title": "If the main earner passes away",
+  "desc": "How much cover the family needs to keep its life and goals going.",
+  "q": "How much life cover does {first}'s family need if {first} passes away?",
+  "kw": [
+   "!passes away",
+   "!passed away",
+   "!protection need",
+   "!main earner"
+  ],
+  "follow": [
+   "life",
+   "sc_disab",
+   "sc_medical"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_crash",
+  "tab": "What-If",
+  "tag": "Market forces",
+  "art": "fall",
+  "sub": "Market forces",
+  "title": "Market crash before retirement",
+  "desc": "A sharp equity fall at the worst time.",
+  "q": "What if markets crash just before {first} retires?",
+  "kw": [
+   "!crash",
+   "!market fall",
+   "!markets fall",
+   "!market falls",
+   "!market drop",
+   "!correction",
+   "!bear market",
+   "!downturn"
+  ],
+  "follow": [
+   "sc_crashearly",
+   "sc_lowret",
+   "sc_retire"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_crashearly",
+  "tab": "What-If",
+  "tag": "Market forces",
+  "art": "fall",
+  "sub": "Market forces",
+  "title": "Market crash early in the career",
+  "desc": "The same fall early on: time to recover, and why timing matters.",
+  "q": "What if markets fall 30% in 3 years' time?",
+  "kw": [
+   "!early crash",
+   "!crash early",
+   "!crash next year",
+   "!crash soon",
+   "!fall next year",
+   "!bear market"
+  ],
+  "follow": [
+   "sc_crash",
+   "sc_lumpvs",
+   "sc_lowret"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_lowret",
+  "tab": "What-If",
+  "tag": "Market forces",
+  "art": "bars",
+  "sub": "Market forces",
+  "title": "Returns lower than expected",
+  "desc": "Long-term returns 2 points lower, everything else the same.",
+  "q": "What if {first}'s returns are 2 points lower than expected?",
+  "kw": [
+   "!lower returns",
+   "!returns are lower",
+   "!returns lower",
+   "!poor returns",
+   "!weak returns",
+   "!low returns"
+  ],
+  "follow": [
+   "sc_inflation",
+   "sc_crash",
+   "sc_sip"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_inflation",
+  "tab": "What-If",
+  "tag": "Market forces",
+  "art": "trend",
+  "sub": "Market forces",
+  "title": "Inflation stays higher",
+  "desc": "Inflation 2 points above the 5% assumption, for spending and goals.",
+  "q": "What if inflation stays 2 points higher for {first}?",
+  "kw": [
+   "!higher inflation",
+   "!inflation rises",
+   "!inflation stays",
+   "!inflation is higher",
+   "!high inflation"
+  ],
+  "follow": [
+   "sc_lowret",
+   "sc_healthinfl",
+   "sc_retire"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_shocks",
+  "tab": "What-If",
+  "tag": "Uncontrolled events",
+  "art": "stack",
+  "sub": "Uncontrolled events",
+  "title": "Three shocks at once",
+  "desc": "Job loss, a market fall and a family expense in the same year.",
+  "q": "What if {first} faces a job loss, a market fall and a family expense in the same year?",
+  "kw": [
+   "!three shocks",
+   "!several setbacks",
+   "!multiple shocks",
+   "!perfect storm",
+   "!all at once and"
+  ],
+  "follow": [
+   "sc_jobloss",
+   "sc_crash",
+   "emergency"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_disaster",
+  "tab": "What-If",
+  "tag": "Uncontrolled events",
+  "art": "shield",
+  "sub": "Uncontrolled events",
+  "title": "Natural disaster damages the home",
+  "desc": "Repairs and temporary housing insurance will not pay, maybe with lost income.",
+  "q": "What if a flood or earthquake damages {first}'s home?",
+  "kw": [
+   "!natural disaster",
+   "!flood",
+   "!earthquake",
+   "!cyclone",
+   "!fire damage",
+   "!storm damage"
+  ],
+  "follow": [
+   "sc_medical",
+   "emergency",
+   "sc_shocks"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_accident",
+  "tab": "What-If",
+  "tag": "Uncontrolled events",
+  "art": "cross",
+  "sub": "Uncontrolled events",
+  "title": "An accident stops work",
+  "desc": "Treatment costs and months without income after an accident.",
+  "q": "What if {first} has an accident and cannot work for 6 months?",
+  "kw": [
+   "!accident",
+   "!injury",
+   "!injured"
+  ],
+  "follow": [
+   "sc_disab",
+   "sc_medical",
+   "sc_protect"
+  ],
+  "cust": true,
+  "scenario": true
+ },
+ {
+  "id": "sc_legal",
+  "tab": "What-If",
+  "tag": "Uncontrolled events",
+  "art": "split",
+  "sub": "Uncontrolled events",
+  "title": "A legal or liability claim",
+  "desc": "A large claim or legal bill from savings: reserve and retirement.",
+  "q": "What if {first} faces a ₹20 L legal claim?",
+  "kw": [
+   "!legal claim",
+   "!lawsuit",
+   "!litigation",
+   "!liability claim",
+   "!court case",
+   "!legal case",
+   "re:\\bsued\\b"
+  ],
+  "follow": [
+   "sc_shocks",
+   "emergency",
+   "sc_medical"
+  ],
+  "cust": true,
+  "scenario": true
+ }
+]

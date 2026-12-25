@@ -1,0 +1,12 @@
+.env
+backend/venv
+venv
+.venv
+*.json.bak
+c8_customers*.json
+frontend
+node_modules
+__pycache__
+data/chats
+data/answer_cache.json
+.git
